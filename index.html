@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DOM Task #2</title>
+    <style>
+      .card {
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px;
+        width: 220px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+      .card img {
+        width: 100%;
+        border-radius: 8px;
+      }
+      .card:hover {
+        transform: scale(1.05);
+      }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="cards" class="container"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
